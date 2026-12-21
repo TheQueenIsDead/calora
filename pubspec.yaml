@@ -42,7 +42,7 @@ dependencies:
   mobile_scanner: ^7.5.1
   sqflite: ^2.4.6
   sqlite3_flutter_libs: ^0.6.0+eol
-  home_widget: ^0.10.0
+  home_widget: ^0.11.0
   path: ^1.9.0
   http: ^1.7.0
   provider: ^6.1.6
